@@ -8,7 +8,7 @@ Docker is an application wrapper that will isolate the application's file system
 
 Please see [Docker Compose Installation Guide](https://docs.docker.com/compose/install/) for instructions. Please note that for Windows and Mac developers may have to install Docker Toolbox or Docker for Windows/Mac.
 
-(Feel free to play around with the Django Docker Composer tutorial, it will provide some intuition ☺) 
+(Feel free to play around with the [Docker Compose Django tutorial](https://docs.docker.com/compose/django/), it will provide some intuition ☺) 
 
 ## Running Docker
 1. Verify that Docker is installed by running `docker-compose --version`. Ensure that the version is at least 1.7.1.
